@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "shwetankg07.caelestia-osd",
+  "name": "Caelestia OSD",
+  "version": "1.0.0",
+  "author": "shwetankg07",
+  "license": "GPL-3.0-only",
+  "description": "Caelestia's volume and brightness slide-out on the right edge, in place of Omarchy's on-screen display. Drag the volume slider past 100% (up to 150%) and the boost shows in amber.",
+  "kinds": [
+    "panel"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "panel": "Osd.qml"
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.osd"
+  }
+}

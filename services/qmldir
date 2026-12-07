@@ -1,0 +1,7 @@
+singleton Audio 1.0 Audio.qml
+singleton Brightness 1.0 Brightness.qml
+singleton Colours 1.0 Colours.qml
+ServiceRef 1.0 ServiceRef.qml
+singleton Time 1.0 Time.qml
+Visual 1.0 Visual.qml
+VisualSource 1.0 VisualSource.qml
